@@ -14,7 +14,7 @@
 /**
  * Plugin Name: Region or ZIP code restriction
  * Description: The plugin restricts Billing/Shipping for custom states and custom zip codes ranges.
- * Version:           1.0.0
+ * Version:           1.0.1
  * Author:            WPspin LLC
  * Author URI:        http://wpspins.com/
  * License:           GPL-2.0+
@@ -30,7 +30,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 	die;
 }
 
-define( 'WPX_CLZ_VERSION', '1.0.0' );
+define( 'WPX_CLZ_VERSION', '1.0.1' );
 define( 'WPX_CLZ_NAME', 'Region or ZIP code restriction' );
 define( 'WPX_CLZ_PLUGIN_NAME', 'wpspins-rpr' );
 define( 'WPX_CLZ_PLUGIN_FILE', plugin_basename( __FILE__ ) );
@@ -44,4 +44,3 @@ define(
 
 // Load Everything.
 require 'classes/load-classes.php';
-

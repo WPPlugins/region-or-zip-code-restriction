@@ -61,6 +61,11 @@ class wpx_clz_RPR_WooCommerce {
 				'id'   => WPX_CLZ_PLUGIN_NAME,
 			);
 			$settings_zipcodes[] = array(
+				'type' => 'title',
+				'id'   => WPX_CLZ_PLUGIN_NAME . '_support_banner',
+				'desc' => 'Not working as expected, or something missing? <a href="mailto:hello@wpspins.com?subject=Region%20or%20ZIP%20code%20restriction%20support">Reach out to us so we can help.</a>',
+			);
+			$settings_zipcodes[] = array(
 				'name'     => __( 'Error Message', 'wpspins-rpr' ),
 				'desc_tip' => __( 'Error message to be appear on Checkout.', 'wpspins-rpr' ),
 				'id'       => WPX_CLZ_PLUGIN_NAME . '_error',
