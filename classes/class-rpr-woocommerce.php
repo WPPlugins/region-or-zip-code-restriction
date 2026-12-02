@@ -66,19 +66,18 @@ class wpx_clz_RPR_WooCommerce {
 				'desc' => 'Not working as expected, or something missing? <a href="mailto:hello@wpspins.com?subject=Region%20or%20ZIP%20code%20restriction%20support">Reach out to us so we can help.</a>',
 			);
 			$settings_zipcodes[] = array(
-				'name'     => __( 'Error Message', 'wpspins-rpr' ),
-				'desc_tip' => __( 'Error message to be appear on Checkout.', 'wpspins-rpr' ),
+				'name'     => __( 'Error Message', 'region-or-zip-code-restriction' ),
+				'desc_tip' => __( 'Error message to be appear on Checkout.', 'region-or-zip-code-restriction' ),
 				'id'       => WPX_CLZ_PLUGIN_NAME . '_error',
 				'type'     => 'text',
-				'desc'     => '<b>Default Error Message: </b>' . __( 'We are sorry for the inconvenience, but due to your state labeling laws, we are unable to ship our products into it!', 'wpspins-rpr' ) . '<br><br>' .
+				'desc'     => '<b>Default Error Message: </b>' . __( 'We are sorry for the inconvenience, but due to your state labeling laws, we are unable to ship our products into it!', 'region-or-zip-code-restriction' ) . '<br><br>' .
 								'<b>Available Placeholders:</b><br>' .
 								'{state} - Will be replaced by the state name.<br>' .
 								'{country} - Will be replaced by the country name.<br>' .
 								'{zipcode} - Will be replaced by the ZIP code.',
-				'default'  => __( 'We are sorry for the inconvenience, but due to your state labeling laws, we are unable to ship our products into it!', 'wpspins-rpr' ),
+				'default'  => __( 'We are sorry for the inconvenience, but due to your state labeling laws, we are unable to ship our products into it!', 'region-or-zip-code-restriction' ),
 				'css'      => 'width:80%',
 			);
-			$zones               = WC_Shipping_Zones::get_zones();
 			$zone_options        = array();
 			$shipping_continents = WC()->countries->get_continents();
 			$allowed_countries   = WC()->countries->get_allowed_countries();
@@ -97,30 +96,30 @@ class wpx_clz_RPR_WooCommerce {
 				}
 			}
 			$settings_zipcodes[] = array(
-				'name'    => __( 'Zone regions', 'wpspins-rpr' ),
+				'name'    => __( 'Zone regions', 'region-or-zip-code-restriction' ),
 				'id'      => WPX_CLZ_PLUGIN_NAME . '_zone_regions',
 				'type'    => 'multiselect',
 				'class'   => 'chosen_select',
 				'options' => $zone_options,
-				'desc'    => __( 'Select the regions within this zone.', 'wpspins-rpr' ),
+				'desc'    => __( 'Select the regions within this zone.', 'region-or-zip-code-restriction' ),
 			);
 			$settings_zipcodes[] = array(
-				'name' => __( 'Restricted ZIP Codes', 'wpspins-rpr' ),
+				'name' => __( 'Restricted ZIP Codes', 'region-or-zip-code-restriction' ),
 				'id'   => WPX_CLZ_PLUGIN_NAME . '_restricted_zipcodes',
 				'type' => 'textarea',
-				'desc' => __( 'Enter ZIP codes where shipping is restricted, separated by commas.', 'wpspins-rpr' ),
+				'desc' => __( 'Enter ZIP codes where shipping is restricted, separated by commas.', 'region-or-zip-code-restriction' ),
 				'css'  => 'width:80%; height: 100px;',
 			);
 			$settings_zipcodes[] = array(
-				'name'    => __( 'Restrict Based On', 'wpspins-rpr' ),
+				'name'    => __( 'Restrict Based On', 'region-or-zip-code-restriction' ),
 				'id'      => WPX_CLZ_PLUGIN_NAME . '_restrict_based_on',
 				'type'    => 'select',
 				'options' => array(
-					'both'     => __( 'Both Billing and Shipping Addresses', 'wpspins-rpr' ),
-					'billing'  => __( 'Only Billing Address', 'wpspins-rpr' ),
-					'shipping' => __( 'Only Shipping Address', 'wpspins-rpr' ),
+					'both'     => __( 'Both Billing and Shipping Addresses', 'region-or-zip-code-restriction' ),
+					'billing'  => __( 'Only Billing Address', 'region-or-zip-code-restriction' ),
+					'shipping' => __( 'Only Shipping Address', 'region-or-zip-code-restriction' ),
 				),
-				'desc'    => __( 'Choose whether to restrict based on billing, shipping, or both addresses.', 'wpspins-rpr' ),
+				'desc'    => __( 'Choose whether to restrict based on billing, shipping, or both addresses.', 'region-or-zip-code-restriction' ),
 				'default' => 'shipping',
 			);
 			$settings_zipcodes[] = array(

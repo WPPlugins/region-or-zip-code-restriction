@@ -1,10 +1,10 @@
-=== Custom Location Restrictor for WooCommerce ===
+=== Region or ZIP code restriction ===
 Contributors: wpspin
 Donate link: 
-Tags: woocommerce, shipping, location, restriction, checkout, zipcode, state, country, address, validation
+Tags: woocommerce, shipping, location, restriction, checkout
 Requires at least: 4.0.0
-Tested up to: 6.9.1
-Stable tag: 1.0.1
+Tested up to: 7.1
+Stable tag: 1.1.0
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 
@@ -90,6 +90,14 @@ This plugin is designed to work alongside popular WooCommerce extensions such as
 
 
 == Changelog ==
+
+= 1.1.0 =
+* Add location restriction validation for the WooCommerce Checkout block and Store API.
+* Enforce restrictions configured for entire continents.
+* Require WooCommerce to be installed and active before plugin activation.
+* Improve classic checkout validation and use the address that triggered a restriction in error-message placeholders.
+* Escape Store API restriction messages before displaying them at checkout.
+* Update the plugin text domain and WordPress.org readme metadata.
 
 = 1.0.1 =
 * Update tested up to version.
